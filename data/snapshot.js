@@ -1,9 +1,9 @@
 window.__INITIAL_SNAPSHOT__ = {
   "competition": "基于视频大模型的通用视频高光剪辑",
   "stage": "半决赛（国赛晋级池 77 支队伍）",
-  "snapshot_id": "20261205_165631",
-  "captured_at": "2026-12-05T16:56:31+08:00",
-  "platform_create_time": "2026-12-05 16:56:32",
+  "snapshot_id": "20261206_013709",
+  "captured_at": "2026-12-06T01:37:09+08:00",
+  "platform_create_time": "2026-12-06 01:37:10",
   "api_url": "https://jluat-smart-app-api.yuntu.cn/third/jsphb",
   "source_url": "https://reg.aicomp.cn/special/phb/detail?id=4843470003011457070&rwId=4863942083800600605&stbh=4863942083800600619",
   "request_params": {
